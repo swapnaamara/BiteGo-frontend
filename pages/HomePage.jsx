@@ -4,7 +4,6 @@ import { useState } from 'react'
 export default function HomePage() {
   const navigate = useNavigate()
   const user = JSON.parse(localStorage.getItem('bitego_user'))
-  
   const [savedAmount, setSavedAmount] = useState(67)
 
   const handleLogout = () => {

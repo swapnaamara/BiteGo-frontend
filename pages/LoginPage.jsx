@@ -30,6 +30,5 @@ export default function LoginPage() {
       </form>
       <p className="link-text">Don't have account? <Link to="/register">Register</Link></p>
     </div>
-  )
-  
+  )  
 }

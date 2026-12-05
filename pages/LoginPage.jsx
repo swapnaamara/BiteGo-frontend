@@ -31,4 +31,5 @@ export default function LoginPage() {
       <p className="link-text">Don't have account? <Link to="/register">Register</Link></p>
     </div>
   )
+  
 }

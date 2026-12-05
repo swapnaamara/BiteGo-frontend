@@ -21,6 +21,7 @@ export default function HomePage() {
       distance: "1.2 km",
       rating: 4.5
     },
+    
     {
       id: 2,
       name: "Pizza Surplus",

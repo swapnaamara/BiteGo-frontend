@@ -11,8 +11,7 @@ export default function HomePage() {
     navigate('/login')
   }
 
-  const restaurants = [
-    
+  const restaurants = [ 
     {
       id: 1,
       name: "Biryani Zone",

@@ -12,6 +12,7 @@ export default function HomePage() {
   }
 
   const restaurants = [
+    
     {
       id: 1,
       name: "Biryani Zone",

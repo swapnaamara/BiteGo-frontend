@@ -246,5 +246,6 @@ html, body, #root {
   transition: 0.2s;
 }
 .btn-order:hover {
-  background: #e55a2b;  
+  background: #e55a2b; 
+  
 }

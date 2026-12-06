@@ -49,6 +49,5 @@ export default function RegisterPage() {
         <p className="link-text">Already have account? <Link to="/login">Login</Link></p>
       </div>
     </div>
-  )
-  
+  )  
 }

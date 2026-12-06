@@ -9,7 +9,7 @@ export default function RegisterPage() {
     e.preventDefault()
     localStorage.setItem('bitego_user', JSON.stringify(form))
     localStorage.setItem('bitego_loggedIn', 'true')
-    navigate('/') // Register ayyaka
+    navigate('/') 
   }
 
   return (

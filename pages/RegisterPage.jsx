@@ -43,6 +43,7 @@ export default function RegisterPage() {
               onChange={e => setForm({...form, password: e.target.value})} 
               required 
             />
+            
           </div>
           <button type="submit" className="btn">Register</button> {/* type="submit" important */}
         </form>
